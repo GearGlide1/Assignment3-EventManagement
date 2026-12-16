@@ -2,7 +2,7 @@ import axios from 'axios'
 import { useEffect, useState } from 'react'
 import { toast } from 'sonner'
 
-export const api = axios.create({ baseURL: '/api', timeout: 15000 })
+export const api = axios.create({ baseURL: '/api', timeout: 90000 })
 export const message = (error) =>
   error.response?.data?.message || 'Could not reach CampusMeet. Check your connection and try again.'
 
